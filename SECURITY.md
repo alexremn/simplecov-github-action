@@ -16,7 +16,7 @@ Please **do not** open a public issue for security vulnerabilities.
 
 Report privately through GitHub's
 [private vulnerability reporting](https://github.com/alexremn/simplecov-github-action/security/advisories/new),
-or email **alexander@remniov.com**.
+or email **security@doneright.dev**.
 
 Include as much detail as you can:
 
