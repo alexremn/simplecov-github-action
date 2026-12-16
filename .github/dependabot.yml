@@ -3,8 +3,13 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     groups:
+      security-minor-patch:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: [minor, patch]
       minor-patch:
         update-types: [minor, patch]
+    assignees: [alexremn]
     schedule:
       interval: "weekly"
     commit-message:
@@ -12,6 +17,10 @@ updates:
 
   - package-ecosystem: "docker"
     directory: "/"
+    assignees: [alexremn]
+    groups:
+      minor-patch:
+        update-types: [minor, patch]
     schedule:
       interval: "weekly"
     commit-message:
