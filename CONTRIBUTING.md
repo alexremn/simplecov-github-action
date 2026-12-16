@@ -45,8 +45,9 @@ docker run --rm \
    your change affects behavior or inputs.
 5. Open a PR using the template and describe what changed and why.
 
-CI runs a lint job, an action self-test, and a Docker build on every PR — make
-sure all checks are green before requesting review.
+CI runs a lint job and an action self-test, which builds the Docker image, on
+every PR that changes more than docs — make sure both are green before requesting
+review.
 
 ## Conventions
 
