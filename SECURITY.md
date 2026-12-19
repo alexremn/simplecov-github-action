@@ -24,5 +24,5 @@ Include as much detail as you can:
 - Steps to reproduce or a proof of concept.
 - The action version / commit affected.
 
-You can expect an initial acknowledgement within 7 days. Once the issue is
+You will get an answer as early as possible, within a week at the latest. Once the issue is
 confirmed, a fix and disclosure timeline will be coordinated with you.
