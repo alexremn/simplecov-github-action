@@ -1,6 +1,6 @@
 name: 'SimpleCov Checker'
 description: 'Check SimpleCov code coverage and report results in GitHub workflow'
-author: 'Alex Remniov'
+author: 'Aleksandr Remniov'
 branding:
   icon: 'check-circle'
   color: 'green'
