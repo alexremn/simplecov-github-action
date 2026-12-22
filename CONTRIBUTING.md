@@ -19,6 +19,9 @@ action.
 # Syntax check (same as CI lint job)
 ruby -c src/check_coverage.rb
 
+# Tests
+docker run --rm -v "$PWD:/action" -w /action ruby:4.0-alpine ruby test/check_coverage_test.rb
+
 # Build the container locally
 docker build -t simplecov-github-action .
 ```
@@ -39,13 +42,13 @@ docker run --rm \
 
 1. Fork the repository and create a feature branch off `main`.
 2. Make your change. Keep it focused — one logical change per PR.
-3. Run `ruby -c src/check_coverage.rb` and build the Docker image to confirm the
+3. Run the tests and build the Docker image to confirm the
    action still works.
 4. Update `README.md` and `CHANGELOG.md` (under an `## [Unreleased]` heading) when
    your change affects behavior or inputs.
 5. Open a PR using the template and describe what changed and why.
 
-CI runs a lint job and an action self-test, which builds the Docker image, on
+CI runs a lint job with the tests, and an action self-test, which builds the Docker image, on
 every PR that changes more than docs — make sure both are green before requesting
 review.
 

@@ -11,7 +11,7 @@
 
 ## Checklist
 
-- [ ] `ruby -c src/check_coverage.rb` passes
+- [ ] `ruby -c src/check_coverage.rb` and `ruby test/check_coverage_test.rb` pass
 - [ ] Docker image builds (`docker build -t simplecov-github-action .`)
 - [ ] `README.md` updated (if inputs/behavior changed)
 - [ ] `CHANGELOG.md` updated under `## [Unreleased]`
