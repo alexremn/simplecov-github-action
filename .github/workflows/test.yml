@@ -26,10 +26,13 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4'
+          ruby-version: '4.0'  # Same as the Dockerfile
 
       - name: Ruby syntax check
         run: ruby -c src/check_coverage.rb
+
+      - name: Run tests
+        run: ruby test/check_coverage_test.rb
 
   test-action:
     runs-on: ubuntu-latest
