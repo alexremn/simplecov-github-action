@@ -7,9 +7,6 @@ LABEL org.opencontainers.image.licenses="MIT"
 
 WORKDIR /app
 
-# Install dependencies
-RUN apk add --no-cache git
-
 # Copy the script
 COPY src/check_coverage.rb /app/check_coverage.rb
 RUN chmod +x /app/check_coverage.rb
